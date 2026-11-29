@@ -1,3 +1,28 @@
+# Suraksha Speak 🦺
+
+**AI Voice-First Workplace Safety Companion for Indian Workers**
+
+🌐 **Live Prototype:** https://suraksha-speak-meghana-2026-tau.vercel.app
+
+Suraksha Speak helps workplace and factory workers access safety guidance, report hazards, and interact through a multilingual voice-first interface.
+
+### Languages
+- English
+- Hindi
+- Kannada
+
+### Prototype features
+- Voice-based safety assistant
+- Workplace safety question interface
+- Hazard reporting
+- Emergency guidance section
+- Recent reports / demo history
+
+### Demo
+Try the live prototype using the link above.
+
+### Prototype limitation
+This is a hackathon prototype. Demonstration responses and local report storage may not represent a production safety system. It should not replace official workplace safety procedures or emergency services.
 # Suraksha Speak - Worker Safety Voice Companion (Prototype)
 
 A beginner-friendly React + Vite prototype for a multilingual, voice-first workplace safety companion. It supports English, Hindi, Kannada, browser speech input where available, spoken replies, sample safety questions, hazard report capture, and local demo report history.
